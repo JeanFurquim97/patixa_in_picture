@@ -10,7 +10,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // Servir as imagens diretamente
-app.use("/imagens", express.static(path.join(__dirname, "public/imagens")));
+app.use("/patixa", express.static(path.join(__dirname, "public/imagens")));
 
 // Ler os nomes dos arquivos da pasta
 const imagensPath = path.join(__dirname, "public/imagens");
